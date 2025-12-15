@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+node_modules
+
+*.lock
+
+pnpm-lock.yaml
+
+.idea
+.idea/
+
+# 临时文件排除
+temp_*.*
