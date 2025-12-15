@@ -1,7 +1,7 @@
 [project]
 name = "chushi-spider-teach"
-version = "0.1.0"
-description = "Add your description here"
+version = "1.0.0"
+description = "初时爬虫逆向教学"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
